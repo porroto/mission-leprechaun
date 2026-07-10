@@ -6,7 +6,7 @@ A live rainbow mission app: real solar geometry + your sky conditions = a GO/NO-
 
 Powered by the **Arco Iris engine** (`src/arcoIris.js`) — the pure-physics core, kept separate so it can drive other faces: classroom dashboards, a Spanish-language version, whatever comes next.
 
-Built by [S.A.T. Labs / OpenLab](https://github.com/porroto). Field-tested on a Washington, D.C. balcony on July 9, 2026 — predicted 82% GO facing ESE; the sky delivered. 🌈
+Built by [S.A.T. Labs / OpenLab](https://github.com/porroto). Field-tested on a Washington, D.C. balcony on July 9, 2026 — predicted 82% GO facing ESE; the sky delivered. 
 
 ## The mission briefing (a.k.a. the physics)
 
